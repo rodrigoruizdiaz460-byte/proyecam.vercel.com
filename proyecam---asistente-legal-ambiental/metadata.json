@@ -1,0 +1,5 @@
+{
+  "name": "PROYECAM - Asistente Legal Ambiental",
+  "description": "Plataforma de consultoría legal ambiental automatizada. Realiza autodiagnósticos, genera planes de acción (PAL) y consulta dudas técnicas con IA especializada en normativa mexicana (LGEEPA, NOMs).",
+  "requestFramePermissions": []
+}
